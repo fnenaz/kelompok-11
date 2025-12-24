@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1766508063 source:d:\kelompok 11\resto.cpp
+	"resto.h"
+
+1766508063 d:\kelompok 11\resto.h
+	<iostream>
+	<string>
+
+1766510272 source:d:\kelompok 11\main.cpp
+	"resto.h"
+
